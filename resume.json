@@ -1,0 +1,135 @@
+{
+  "basics": {
+    "name": "Depras Nur Yadi",
+    "label": "Software Engineer",
+    "email": "deprasny@gmail.com",
+    "phone": "+62 877 2203 6165",
+    "location": {
+      "city": "Bandung",
+      "country": "Indonesia"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "url": "https://linkedin.com/in/depras-n-357426225"
+      },
+      {
+        "network": "GitHub",
+        "url": "https://github.com/Deprasny"
+      }
+    ]
+  },
+  "summary": "Versatile Software Engineer with 4+ years of experience delivering full-stack web and mobile applications across government, enterprise, and agency environments. Capable of handling end-to-end development — from database design and backend APIs (Node.js, Express, Go, Laravel, Python) to responsive frontend interfaces (React, Next.js, Vue.js) and cloud infrastructure (AWS, GCP). Proven track record of building production systems solo, including payment gateways, government platforms, and cross-platform mobile apps. Leverages AI-assisted workflows to accelerate delivery without compromising quality.",
+  "work": [
+    {
+      "company": "PotenLab",
+      "position": "Software Engineer",
+      "type": "Contract",
+      "mode": "Remote",
+      "location": "South Korea",
+      "startDate": "January 2026",
+      "endDate": "Present",
+      "highlights": [
+        "Building https://www.purpleelephant.info/ko — a job-seeking platform for people with disabilities in South Korea",
+        "Building https://www.cardit.co.kr/ — a rental car platform in South Korea",
+        "Developing full-stack cross-platform applications solo from Figma using Next.js, AWS Lambda, Amazon RDS, and Capacitor for iOS/Android",
+        "Leveraging AI-assisted development tools (Claude Code, MCP) to accelerate delivery timelines"
+      ]
+    },
+    {
+      "company": "Ministry of Home Affairs of the Republic of Indonesia",
+      "position": "Software Engineer",
+      "type": "Contract",
+      "mode": "On-site",
+      "location": "Jakarta",
+      "startDate": "May 2025",
+      "endDate": "January 2026",
+      "highlights": [
+        "Rebuilt https://www.kemendagri.go.id/ from the ground up as a solo developer using Next.js, Express.js, and PostgreSQL",
+        "Maintained and enhanced pelita.kemendagri.go.id (Next.js, Hono.js) — adding features and resolving bugs across 20+ database tables",
+        "Maintained and improved existing Go microservices, fixing bugs and optimizing backend performance",
+        "Wrote Python deployment scripts for server automation, streamlining release processes"
+      ]
+    },
+    {
+      "company": "PT Swamedia Informatika",
+      "position": "Software Developer",
+      "type": "Contract",
+      "mode": "On-site",
+      "location": "Bandung",
+      "startDate": "June 2023",
+      "endDate": "June 2025",
+      "highlights": [
+        "Led frontend development across 3 projects for ASDP Indonesia Ferry, the national ferry operator",
+        "Created the entire frontend for a payment gateway system (ASDP Payment Switcher) handling multiple payment methods with PCI compliance",
+        "Served as solo frontend developer for a proof-of-concept ticketing system, designing reusable component architecture"
+      ]
+    },
+    {
+      "company": "Disketsa Digital Consultant Agency",
+      "position": "Software Engineer",
+      "type": "Freelance",
+      "mode": "Remote",
+      "location": "Bandung",
+      "startDate": "October 2021",
+      "endDate": "June 2023",
+      "highlights": [
+        "Delivered full-stack web solutions using React, Next.js, Vue.js, Laravel, and Go for 5+ clients with measurable business growth",
+        "Built end-to-end features from database design and REST API development to responsive, accessible frontend interfaces",
+        "Implemented state management (Redux, Pinia), API integration patterns, and testing strategies across projects"
+      ]
+    },
+    {
+      "company": "SEAMEO QITEP",
+      "position": "Full Stack Developer",
+      "type": "Internship",
+      "mode": "On-site",
+      "location": "Bandung",
+      "startDate": "January 2022",
+      "endDate": "March 2022",
+      "highlights": [
+        "Designed and developed an alumni management system using Laravel, Blade, Tailwind CSS, and MySQL",
+        "Built responsive UI and optimized database schema for efficient querying of alumni records"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certified Web Developer",
+      "issuer": "BNSP (Indonesian Professional Certification Authority)",
+      "date": "October 2025"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Politeknik Piksi Ganesha",
+      "area": "Informatics Management",
+      "studyType": "Bachelor of Applied Computer Science",
+      "startDate": "2018",
+      "endDate": "2022",
+      "gpa": "3.66/4.00"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Languages",
+      "keywords": ["JavaScript", "TypeScript", "PHP", "Go", "Python", "HTML", "CSS"]
+    },
+    {
+      "name": "Frontend",
+      "keywords": ["React", "Next.js", "Vue.js", "Tailwind CSS", "shadcn/ui", "Capacitor"]
+    },
+    {
+      "name": "Backend",
+      "keywords": ["Node.js", "Express.js", "Hono.js", "Laravel", "REST APIs", "PostgreSQL", "MySQL"]
+    },
+    {
+      "name": "Cloud & Tools",
+      "keywords": ["AWS (Lambda, RDS)", "Google Cloud Platform (GCP)", "Git", "CI/CD", "Figma", "Docker"]
+    },
+    {
+      "name": "Spoken Languages",
+      "keywords": ["Indonesian (Native)", "English (Professional)"]
+    }
+  ]
+}

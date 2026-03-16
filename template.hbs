@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{basics.name}} - Resume</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="resume">
+
+    {{!-- Contact Information --}}
+    <div class="contact-section">
+      <h1>{{basics.name}}</h1>
+      <p class="label">{{basics.label}}</p>
+      <p class="contact-info">
+        <span class="sr-label">Email: </span><a href="mailto:{{basics.email}}">{{basics.email}}</a>{{#if basics.phone}} · <span class="sr-label">Phone: </span>{{basics.phone}}{{/if}}{{#if basics.location}} · <span class="sr-label">Location: </span>{{basics.location.city}}, {{basics.location.country}}{{/if}}
+      </p>
+      <p class="contact-links">
+        {{#if basics.url}}<span class="sr-label">Website: </span><a href="{{basics.url}}">{{stripProtocol basics.url}}</a>{{/if}}{{#each basics.profiles}}{{#if @first}}{{#unless ../basics.url}}{{else}} · {{/unless}}{{else}} · {{/if}}<span class="sr-label">{{this.network}}: </span><a href="{{this.url}}">{{stripProtocol this.url}}</a>{{/each}}
+      </p>
+    </div>
+
+    {{!-- Professional Summary --}}
+    {{#if summary}}
+    <section>
+      <h2>Professional Summary</h2>
+      <p>{{summary}}</p>
+    </section>
+    {{/if}}
+
+    {{!-- Work Experience --}}
+    {{#if work}}
+    <section>
+      <h2>Work Experience</h2>
+      {{#each work}}
+      <div class="entry">
+        <div class="entry-header">
+          <h3>{{this.position}}</h3>
+          <span class="date">{{this.startDate}} - {{this.endDate}}</span>
+        </div>
+        <p class="organization">{{this.company}}{{#if this.type}} · {{this.type}}{{/if}}{{#if this.mode}} · {{this.mode}}{{/if}}{{#if this.location}} · {{this.location}}{{/if}}</p>
+        {{#if this.highlights}}
+        <ul>
+          {{#each this.highlights}}
+          <li>{{autolink this}}</li>
+          {{/each}}
+        </ul>
+        {{/if}}
+      </div>
+      {{/each}}
+    </section>
+    {{/if}}
+
+    {{!-- Skills --}}
+    {{#if skills}}
+    <section>
+      <h2>Skills</h2>
+      {{#each skills}}
+      <div class="skill-row">
+        <strong>{{this.name}}:</strong> {{join this.keywords ", "}}
+      </div>
+      {{/each}}
+    </section>
+    {{/if}}
+
+    {{!-- Certifications --}}
+    {{#if certifications}}
+    <section>
+      <h2>Certifications</h2>
+      {{#each certifications}}
+      <div class="entry">
+        <div class="entry-header">
+          <h3>{{this.name}}</h3>
+          <span class="date">{{this.date}}</span>
+        </div>
+        <p class="organization">{{this.issuer}}</p>
+      </div>
+      {{/each}}
+    </section>
+    {{/if}}
+
+    {{!-- Education --}}
+    {{#if education}}
+    <section>
+      <h2>Education</h2>
+      {{#each education}}
+      <div class="entry">
+        <div class="entry-header">
+          <h3>{{this.studyType}} in {{this.area}}</h3>
+          <span class="date">{{this.startDate}} - {{this.endDate}}</span>
+        </div>
+        <p class="organization">{{this.institution}}{{#if this.gpa}} | GPA: {{this.gpa}}{{/if}}</p>
+      </div>
+      {{/each}}
+    </section>
+    {{/if}}
+
+    {{!-- Projects --}}
+    {{#if projects}}
+    <section>
+      <h2>Projects</h2>
+      {{#each projects}}
+      <div class="entry">
+        <h3>{{this.name}}</h3>
+        <p>{{this.description}}</p>
+        {{#if this.url}}<p class="project-url">{{this.url}}</p>{{/if}}
+        {{#if this.highlights}}
+        <ul>
+          {{#each this.highlights}}
+          <li>{{this}}</li>
+          {{/each}}
+        </ul>
+        {{/if}}
+      </div>
+      {{/each}}
+    </section>
+    {{/if}}
+
+    {{!-- Languages --}}
+    {{#if languages}}
+    <section>
+      <h2>Languages</h2>
+      <p>
+        {{#each languages}}{{#unless @first}}, {{/unless}}{{this.language}} ({{this.fluency}}){{/each}}
+      </p>
+    </section>
+    {{/if}}
+
+  </div>
+</body>
+</html>
